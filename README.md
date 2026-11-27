@@ -1,25 +1,22 @@
 <div align="center">
 
-# Olá, eu sou o Leonardo Guaraci! 👋
+<img src="assets/leonardo-banner.gif" width="100%" alt="Leonardo Guaraci — Engenharia de Software e desenvolvimento Full Stack. Construir, entender, testar e evoluir." />
 
-### Engenheiro de Software · Desenvolvedor Full Stack
+### Olá! Sou o Leonardo Guaraci 👋
 
-**Java & Spring Boot | React & Next.js | PostgreSQL**
+**Engenheiro de Software · Administrador de Empresas · Desenvolvedor Full Stack**
 
-Tecnologia, visão de negócio e aprendizado contínuo para construir soluções de software.
+Unindo tecnologia, processos e dados para construir soluções de software.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+[Sobre mim](#sobre-mim) · [Formação](#formacao) · [Tecnologias](#tecnologias) · [Como desenvolvo](#como-desenvolvo) · [Objetivo](#objetivo)
 
 </div>
 
 ---
 
-## Sobre mim
+<a id="sobre-mim"></a>
+
+## 👨‍💻 Sobre mim
 
 Sou **Engenheiro de Software e Administrador de Empresas**, com formação complementar em desenvolvimento, gestão, finanças e análise de dados.
 
@@ -27,7 +24,9 @@ Meu foco é o desenvolvimento **Full Stack**, conectando interfaces, APIs e banc
 
 Minha experiência de formação em Administração e Finanças contribui com uma visão de processos, planejamento e organização. Ao estudar e construir software, procuro relacionar as decisões técnicas às necessidades de quem vai usar o sistema.
 
-## Formação e visão de negócio 🎓
+<a id="formacao"></a>
+
+## 🎓 Formação e visão de negócio
 
 - **Graduações:** Administração de Empresas e Engenharia de Software.
 - **Pós-graduações:** Desenvolvimento Full Stack, Cloud Computing e Ciência de Dados.
@@ -36,20 +35,44 @@ Minha experiência de formação em Administração e Finanças contribui com um
 
 Essa combinação me ajuda a analisar aplicações também pelo lado dos **processos, custos, controles, dados e regras de negócio**.
 
-## Stack principal 🛠️
+<a id="tecnologias"></a>
 
-Tecnologias e conceitos que concentram minha prática atual:
+## 🛠️ Tecnologias que conectam as camadas
 
-| Área | Tecnologias e conhecimentos |
-| --- | --- |
-| **Backend** | Java, Spring Boot, Spring Security, Spring Data JPA/Hibernate e APIs REST |
-| **Frontend** | JavaScript, TypeScript, React, Next.js, HTML, CSS e Tailwind CSS |
-| **Banco de dados** | PostgreSQL, SQL, modelagem e relacionamentos entre entidades |
-| **Autenticação e acesso** | JWT, BCrypt, validação de dados e permissões por perfil |
-| **Organização do código** | Arquitetura em camadas, separação de responsabilidades e estudo dos princípios SOLID |
-| **Desenvolvimento** | Git, GitHub, integração de APIs, JSON, testes e debugging |
+Minha prática atual se concentra em conectar **interface, regras de negócio e persistência**.
 
-## O que busco compreender no código
+### Backend & segurança
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-334155?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+Java, Spring Data JPA/Hibernate, APIs REST, autenticação, autorização, BCrypt e validação de dados.
+
+### Frontend & experiência de uso
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+JavaScript, HTML, CSS, componentes, navegação e integração das interfaces com a API.
+
+### Dados & ferramentas
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+SQL, modelagem e relacionamentos entre entidades, JSON, versionamento, testes e debugging.
+
+| 🏗️ Organização | 🔐 Controle de acesso | 🗄️ Dados |
+| --- | --- | --- |
+| Arquitetura em camadas e separação de responsabilidades | Permissões por perfil e verificação da titularidade | Modelagem, persistência e transações |
+| Estudo e aplicação progressiva dos princípios SOLID | Autenticação e autorização com regras no backend | Consistência e prevenção de operações duplicadas |
+
+## 🔎 Meu olhar sobre o desenvolvimento
 
 - **O fluxo completo:** da ação na interface até a persistência no banco e a resposta da API.
 - **As regras de negócio:** estados, validações e condições necessárias para cada operação.
@@ -58,9 +81,19 @@ Tecnologias e conceitos que concentram minha prática atual:
 - **A qualidade:** tratamento de erros, testes, investigação de falhas e manutenção do código.
 - **A rastreabilidade:** registros de auditoria que ajudem a entender quem fez uma ação e quando ela aconteceu.
 
-## Como organizo meu desenvolvimento 🧠
+<a id="como-desenvolvo"></a>
 
-**Entender → Planejar → Modelar → Implementar → Testar → Corrigir → Evoluir**
+## 🧠 Da ideia ao código
+
+```text
+  ENTENDER    →    PLANEJAR    →    MODELAR
+                                      ↓
+  EVOLUIR     ←    TESTAR      ←    IMPLEMENTAR
+                     ↓
+                  CORRIGIR
+```
+
+**Construção prática, revisão das decisões e melhoria contínua.**
 
 Antes de implementar, procuro responder:
 
@@ -73,7 +106,9 @@ Antes de implementar, procuro responder:
 
 Aprendo pela construção prática, pela leitura do código e pela revisão das decisões tomadas. Meu objetivo é desenvolver autonomia para explicar, implementar e evoluir cada parte do sistema.
 
-## Conhecimentos complementares
+---
+
+## 🧩 Conhecimentos complementares
 
 Além da stack principal, tive contato com as tecnologias abaixo por meio de estudos, projetos ou experimentação. Elas representam uma base complementar, com níveis diferentes de prática.
 
@@ -106,7 +141,7 @@ Além da stack principal, tive contato com as tecnologias abaixo por meio de est
 
 </details>
 
-## Caminhos de aprendizado 🌱
+## 🌱 Em constante evolução
 
 Quero aprofundar minha base em **testes, segurança, arquitetura de software, infraestrutura e qualidade**, com prática progressiva em Docker, CI/CD, observabilidade, cache, mensageria e sistemas distribuídos.
 
@@ -125,7 +160,9 @@ Esses são interesses de evolução, apresentados separadamente das tecnologias 
 
 </details>
 
-## Objetivo profissional 🎯
+<a id="objetivo"></a>
+
+## 🎯 Objetivo profissional
 
 Busco uma oportunidade em **Desenvolvimento de Software / Engenharia de Software**, onde possa aplicar minha formação multidisciplinar, contribuir com a equipe e continuar aprendendo com problemas reais.
 
@@ -135,8 +172,10 @@ Tenho interesse em construir e evoluir aplicações que conectem **código, proc
 
 <div align="center">
 
-**Construir. Entender. Testar. Melhorar. Repetir.**
+### Construir. Entender. Testar. Melhorar. Repetir. 🚀
 
 Transformando conhecimento técnico e visão de negócio em software.
+
+[Voltar ao início](#sobre-mim)
 
 </div>
