@@ -8,7 +8,13 @@
 
 Unindo tecnologia, processos e dados para construir soluções de software.
 
-[Sobre mim](#sobre-mim) · [Formação](#formacao) · [Tecnologias](#tecnologias) · [Como desenvolvo](#como-desenvolvo) · [Objetivo](#objetivo)
+<p align="center">
+<a href="#sobre-mim"><img src="assets/nav-sobre.png" height="41" alt="Sobre mim" /></a>
+<a href="#formacao"><img src="assets/nav-formacao.png" height="41" alt="Formação" /></a>
+<a href="#tecnologias"><img src="assets/nav-tecnologias.png" height="41" alt="Tecnologias" /></a>
+<a href="#como-desenvolvo"><img src="assets/nav-desenvolvo.png" height="41" alt="Como desenvolvo" /></a>
+<a href="#objetivo"><img src="assets/nav-objetivo.png" height="41" alt="Objetivo" /></a>
+</p>
 
 </div>
 
@@ -110,43 +116,43 @@ Aprendo pela construção prática, pela leitura do código e pela revisão das 
 
 ## 🧩 Conhecimentos complementares
 
-Além da stack principal, tive contato com as tecnologias abaixo por meio de estudos, projetos ou experimentação. Elas representam uma base complementar, com níveis diferentes de prática.
+Além da stack principal, tive contato com estas áreas por meio de estudos, projetos e experimentação. Os níveis de prática variam conforme a tecnologia.
 
-<details>
-<summary><strong>Linguagens, desenvolvimento web e bancos de dados</strong></summary>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>💻 Linguagens & automação</h3>
+<p><code>Python</code> <code>C</code> <code>C++</code> <code>C#</code> <code>PHP</code> <code>MQL5</code></p>
+<p>Lógica algorítmica, automação, regras operacionais e gerenciamento de risco.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🌐 Web & dados</h3>
+<p><code>Node.js</code> <code>.NET</code> <code>Bootstrap</code></p>
+<p><code>MySQL</code> <code>MongoDB</code></p>
+<p>Estudos e experimentação com desenvolvimento web e diferentes bancos de dados.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>⚙️ Infraestrutura & organização</h3>
+<p><code>Docker</code> <code>Scrum</code> <code>Kanban</code></p>
+<p>Fundamentos de infraestrutura, organização de atividades e evolução incremental de funcionalidades.</p>
+</td>
+<td width="50%" valign="top">
+<h3>📊 Gestão, finanças & análise</h3>
+<p>Administração e rotinas administrativas, matemática financeira, finanças, contabilidade, auditoria e controladoria.</p>
+<p>Modelagem de dados e Ciência de Dados.</p>
+</td>
+</tr>
+</table>
 
-- **Linguagens:** Python, C, C++, C#, PHP e MQL5.
-- **Backend e web:** Node.js, .NET e Bootstrap.
-- **Dados:** MySQL e MongoDB.
-- **Automação:** lógica algorítmica, regras operacionais e gerenciamento de risco.
-
-</details>
-
-<details>
-<summary><strong>Infraestrutura, organização e metodologias</strong></summary>
-
-- Docker e fundamentos de infraestrutura.
-- Scrum e Kanban.
-- Organização de atividades e evolução incremental de funcionalidades.
-
-</details>
-
-<details>
-<summary><strong>Gestão, dados e finanças</strong></summary>
-
-- Administração e rotinas administrativas.
-- Matemática financeira e finanças.
-- Contabilidade, auditoria e controladoria.
-- Modelagem de dados e Ciência de Dados.
-
-</details>
+---
 
 ## 🌱 Em constante evolução
 
 Quero aprofundar minha base em **testes, segurança, arquitetura de software, infraestrutura e qualidade**, com prática progressiva em Docker, CI/CD, observabilidade, cache, mensageria e sistemas distribuídos.
 
-<details>
-<summary><strong>Outras tecnologias que quero explorar</strong></summary>
+### Outras tecnologias que quero explorar
 
 | Frente | Interesses de estudo |
 | --- | --- |
@@ -158,7 +164,7 @@ Quero aprofundar minha base em **testes, segurança, arquitetura de software, in
 
 Esses são interesses de evolução, apresentados separadamente das tecnologias que utilizo com maior foco atualmente.
 
-</details>
+
 
 <a id="objetivo"></a>
 
