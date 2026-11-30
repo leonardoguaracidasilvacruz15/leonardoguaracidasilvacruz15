@@ -2,7 +2,7 @@
 
 <img src="assets/leonardo-banner.gif" width="100%" alt="Leonardo Guaraci — Engenharia de Software e desenvolvimento Full Stack. Construir, entender, testar e evoluir." />
 
-### Olá! Sou o Leonardo Guaraci 👋
+### Olá! Sou o Leonardo Guaraci Da Silva Cruz👋
 
 **Engenheiro de Software · Administrador de Empresas · Desenvolvedor Full Stack**
 
