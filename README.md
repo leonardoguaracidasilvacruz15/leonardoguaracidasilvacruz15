@@ -1,19 +1,26 @@
 <div align="center">
 
-<img src="assets/leonardo-banner.gif" width="100%" alt="Leonardo Guaraci — Engenharia de Software e desenvolvimento Full Stack. Construir, entender, testar e evoluir." />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=transparent&height=100&text=LEONARDO&fontColor=22D3EE&fontSize=62&animation=fadeIn" alt="LEONARDO" />
 
-### Olá! Sou o Leonardo👋
+<img src="assets/leonardo-banner.gif" width="100%" alt="Leonardo Guaraci — Engenharia de Software e desenvolvimento Full Stack" />
 
-**Engenheiro de Software · Administrador de Empresas · Desenvolvedor Full Stack**
+<br />
+<br />
 
-Unindo tecnologia, processos e dados para construir soluções de software.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=1400&color=22D3EE&center=true&vCenter=true&width=760&height=55&lines=Engenheiro+de+Software;Administrador+de+Empresas;Desenvolvedor+Full+Stack;Tecnologia%2C+processos+e+dados" width="100%" alt="Engenheiro de Software, Administrador de Empresas e Desenvolvedor Full Stack" />
 
-<p align="center">
-<a href="#sobre-mim"><img src="assets/nav-sobre.png" height="41" alt="Sobre mim" /></a>
-<a href="#formacao"><img src="assets/nav-formacao.png" height="41" alt="Formação" /></a>
-<a href="#tecnologias"><img src="assets/nav-tecnologias.png" height="41" alt="Tecnologias" /></a>
-<a href="#como-desenvolvo"><img src="assets/nav-desenvolvo.png" height="41" alt="Como desenvolvo" /></a>
-<a href="#objetivo"><img src="assets/nav-objetivo.png" height="41" alt="Objetivo" /></a>
+<p>
+  <strong>Construindo soluções com código, visão de negócio e aprendizado contínuo.</strong>
+</p>
+
+<br />
+
+<p>
+  <a href="#sobre-mim"><img src="assets/nav-sobre.png" height="41" alt="Sobre mim" /></a>
+  <a href="#formacao"><img src="assets/nav-formacao.png" height="41" alt="Formação" /></a>
+  <a href="#tecnologias"><img src="assets/nav-tecnologias.png" height="41" alt="Tecnologias" /></a>
+  <a href="#como-desenvolvo"><img src="assets/nav-desenvolvo.png" height="41" alt="Como desenvolvo" /></a>
+  <a href="#objetivo"><img src="assets/nav-objetivo.png" height="41" alt="Objetivo profissional" /></a>
 </p>
 
 </div>
@@ -22,554 +29,434 @@ Unindo tecnologia, processos e dados para construir soluções de software.
 
 <a id="sobre-mim"></a>
 
-<div align="center">
+## `01` — Sobre mim
 
-## 👨‍💻 SOBRE MIM
+Sou **Leonardo**, Engenheiro de Software e Administrador de Empresas, com foco em desenvolvimento **Full Stack**.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&height=45&lines=Software+Engineering;Full+Stack+Development;Technology+%2B+Business" alt="Software Engineering" />
+Gosto de acompanhar o caminho completo de uma funcionalidade: entender a necessidade do usuário, construir a interface, implementar as regras da API e garantir a persistência dos dados.
 
-</div>
+Minha formação em Administração e Finanças acrescenta uma visão de **processos, custos, controles e regras de negócio** às decisões técnicas.
 
-Sou **Engenheiro de Software e Administrador de Empresas**, com formação multidisciplinar em tecnologia, gestão, finanças e ciência de dados.
-
-Meu foco está no desenvolvimento Full Stack, na integração entre interfaces, APIs, regras de negócio, segurança e persistência de dados.
-
-Busco compreender o ciclo completo de desenvolvimento de software, relacionando decisões técnicas às necessidades dos usuários e das organizações.
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/SOFTWARE-ENGINEERING-0284C7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FULL-STACK-172554?style=for-the-badge" />
-<img src="https://img.shields.io/badge/BUSINESS-MANAGEMENT-0E7490?style=for-the-badge" />
-
-</div>
+```typescript
+const leonardo = {
+  foco: "Desenvolvimento Full Stack",
+  conexoes: ["Tecnologia", "Processos", "Dados"],
+  prioridades: [
+    "Clareza na implementação",
+    "Segurança e consistência",
+    "Qualidade e evolução contínua"
+  ],
+  metodo: ["Entender", "Construir", "Testar", "Melhorar"]
+};
+```
 
 ---
 
 <a id="formacao"></a>
 
-<div align="center">
+## `02` — Formação & visão de negócio
 
-## 🎓 FORMAÇÃO ACADÊMICA
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2800&pause=1500&color=A78BFA&center=true&vCenter=true&width=800&height=55&lines=Conhecimento+t%C3%A9cnico+%2B+vis%C3%A3o+de+neg%C3%B3cio;Software%2C+gest%C3%A3o+e+an%C3%A1lise+de+dados;Aprender%2C+conectar+e+aplicar" width="100%" alt="Conhecimento técnico, visão de negócio e análise de dados" />
+</p>
 
-### Tecnologia, gestão e inteligência de negócios
+<table width="100%">
+<tr>
+<td>
 
-<img src="https://img.shields.io/badge/GRADUA%C3%87%C3%95ES-0284C7?style=for-the-badge" />
+<h3>🎓 Graduações</h3>
 
-**Engenharia de Software**
+<p>
+  <img src="https://img.shields.io/badge/ENGENHARIA_DE_SOFTWARE-164E63?style=for-the-badge" alt="Engenharia de Software" />
+  <img src="https://img.shields.io/badge/ADMINISTRAÇÃO_DE_EMPRESAS-312E81?style=for-the-badge" alt="Administração de Empresas" />
+</p>
 
-**Administração de Empresas**
+<p>Uma base que conecta desenvolvimento de sistemas, organização de processos e entendimento do negócio.</p>
 
-<br/>
+</td>
+</tr>
+<tr>
+<td>
 
-<img src="https://img.shields.io/badge/P%C3%93S_GRADUA%C3%87%C3%95ES-0E7490?style=for-the-badge" />
+<h3>💻 Pós-graduações</h3>
 
-Desenvolvimento Full Stack  
-Cloud Computing  
-Ciência de Dados
+<p>
+  <img src="https://img.shields.io/badge/DESENVOLVIMENTO_FULL_STACK-164E63?style=for-the-badge" alt="Desenvolvimento Full Stack" />
+  <img src="https://img.shields.io/badge/CLOUD_COMPUTING-1E3A5F?style=for-the-badge" alt="Cloud Computing" />
+  <img src="https://img.shields.io/badge/CIÊNCIA_DE_DADOS-312E81?style=for-the-badge" alt="Ciência de Dados" />
+</p>
 
-<br/>
+<p>Formação complementar em desenvolvimento, computação em nuvem e análise de dados.</p>
 
-<img src="https://img.shields.io/badge/MBAs_E_ESPECIALIZA%C3%87%C3%95ES-172554?style=for-the-badge" />
+</td>
+</tr>
+<tr>
+<td>
 
-Administração · Finanças · Contabilidade  
-Auditoria · Controladoria
+<h3>📊 MBAs & gestão</h3>
 
-<br/>
+<p>
+  <code>Administração</code>
+  <code>Contabilidade</code>
+  <code>Finanças</code>
+  <code>Auditoria</code>
+  <code>Controladoria</code>
+</p>
 
-**Código + Processos + Dados + Visão de negócio**
+<p>Formação com foco em planejamento, custos, controles e análise para apoiar decisões.</p>
 
-</div>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <strong>Tecnologia + processos + dados + visão de negócio</strong>
+</p>
 
 ---
 
 <a id="tecnologias"></a>
 
-<div align="center">
+## `03` — Tecnologias
 
-# ⚡ TECHNOLOGY STACK
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=1300&color=22D3EE&center=true&vCenter=true&width=800&height=55&lines=Interfaces+conectadas+a+APIs;Regras+de+neg%C3%B3cio+no+backend;Dados+com+consist%C3%AAncia+e+seguran%C3%A7a" width="100%" alt="Interfaces, APIs, regras de negócio e persistência de dados" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=45&lines=Frontend+Development;Backend+Development;Database+Engineering;Software+Architecture" alt="Technology Stack" />
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-</div>
+<p>
+  <img src="https://img.shields.io/badge/01-BACKEND_%26_SEGURANÇA-164E63?style=for-the-badge&labelColor=0D1117" alt="Backend e segurança" />
+</p>
 
----
+<h3>⚙️ O motor da aplicação</h3>
 
-<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" height="46" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=spring&theme=dark" height="46" alt="Spring" />
+</p>
 
-## 01 — FRONTEND DEVELOPMENT
+<p>
+  <strong>Java · Spring Boot · Spring Security</strong>
+</p>
 
-<br/>
+<p>
+  <code>APIs REST</code>
+  <code>JWT</code>
+  <code>JPA / Hibernate</code>
+  <code>BCrypt</code>
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,vue&theme=dark&perline=8" width="85%" alt="Tecnologias frontend" />
+<p>Regras de negócio, autenticação, autorização e validação de dados.</p>
 
-<br/>
+</td>
+<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=tailwind,bootstrap,sass,vite&theme=dark&perline=4" width="43%" alt="Ferramentas frontend" />
+<p>
+  <img src="https://img.shields.io/badge/02-FRONTEND_%26_INTERFACE-312E81?style=for-the-badge&labelColor=0D1117" alt="Frontend e interface" />
+</p>
 
-### Interfaces, componentes e experiência do usuário
+<h3>🖥️ A conexão com o usuário</h3>
 
-HTML5 · CSS3 · JavaScript · TypeScript
+<p>
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" height="46" alt="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="46" alt="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="46" alt="Next.js" />
+  <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="46" alt="Tailwind CSS" />
+</p>
 
-React · Next.js · Angular CLI · Vue.js
+<p>
+  <strong>TypeScript · React · Next.js · Tailwind CSS</strong>
+</p>
 
-Tailwind CSS · Bootstrap · SCSS · Vite
+<p>
+  <code>JavaScript</code>
+  <code>HTML</code>
+  <code>CSS</code>
+  <code>Componentes</code>
+</p>
 
-<br/>
+<p>Interfaces, navegação e integração com os serviços da aplicação.</p>
 
-<img src="https://img.shields.io/badge/COMPONENTIZA%C3%87%C3%83O-0D2238?style=flat-square" />
-<img src="https://img.shields.io/badge/REATIVIDADE-0E7490?style=flat-square" />
-<img src="https://img.shields.io/badge/RESPONSIVIDADE-0284C7?style=flat-square" />
-<img src="https://img.shields.io/badge/CSS_GRID-172554?style=flat-square" />
-<img src="https://img.shields.io/badge/FLEXBOX-0D2238?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<br/>
+<p>
+  <img src="https://img.shields.io/badge/03-DADOS_%26_PERSISTÊNCIA-155E75?style=for-the-badge&labelColor=0D1117" alt="Dados e persistência" />
+</p>
 
-Estados · Eventos · Hooks · Diretivas · Navegação  
-Integração com APIs · Consumo de dados · Animações
+<h3>🗄️ A estrutura da informação</h3>
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="46" alt="PostgreSQL" />
+</p>
 
----
+<p><strong>PostgreSQL · SQL · Modelagem de dados</strong></p>
 
-<div align="center">
+<p>
+  <code>Relacionamentos</code>
+  <code>Transações</code>
+  <code>Integridade</code>
+</p>
 
-## 02 — BACKEND DEVELOPMENT
+<p>Organização dos dados, consistência e prevenção de operações duplicadas.</p>
 
-<br/>
+</td>
+<td width="50%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark" width="45%" alt="Tecnologias backend" />
+<p>
+  <img src="https://img.shields.io/badge/04-FERRAMENTAS_%26_QUALIDADE-3730A3?style=for-the-badge&labelColor=0D1117" alt="Ferramentas e qualidade" />
+</p>
 
-### Java & Spring Boot
+<h3>🛠️ A evolução do código</h3>
 
-Desenvolvimento de APIs REST e aplicações em camadas.
+<p>
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" height="46" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" height="46" alt="GitHub" />
+</p>
 
-<br/>
+<p><strong>Git · GitHub · Testes · Debugging</strong></p>
 
-<img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/SPRING_DATA_JPA-0E7490?style=for-the-badge" />
-<img src="https://img.shields.io/badge/REST_API-172554?style=for-the-badge" />
-<img src="https://img.shields.io/badge/JSON-334155?style=for-the-badge&logo=json" />
+<p>
+  <code>Versionamento</code>
+  <code>Investigação</code>
+  <code>Manutenção</code>
+</p>
 
-</div>
+<p>Histórico de alterações, verificação de comportamentos e melhoria contínua.</p>
 
-```mermaid
-flowchart LR
-    A["Controller"] --> B["Service"]
-    B --> C["Repository"]
-    C --> D["Database"]
-
-    classDef blue fill:#10253D,stroke:#38BDF8,color:#FFFFFF,stroke-width:2px
-    class A,B,C,D blue
-```
-
-<div align="center">
-
-Controllers · Services · Repositories · Entities · DTOs
-
-Injeção de dependências · Validação de dados  
-Regras de negócio · Transações · Tratamento de erros
-
-</div>
-
----
-
-<div align="center">
-
-## 03 — SECURITY & AUTHENTICATION
-
-<br/>
-
-<img src="https://img.shields.io/badge/SPRING_SECURITY-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
-<img src="https://img.shields.io/badge/JWT-172554?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-<img src="https://img.shields.io/badge/BCRYPT-0E7490?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RBAC-0284C7?style=for-the-badge" />
-
-<br/><br/>
-
-### 🔑 Autenticação
-
-Login · Credenciais · Hash de senhas  
-Tokens JWT · Códigos de verificação · Validação de identidade
-
-### 🛡️ Autorização
-
-Permissões por perfil · Controle de acesso  
-Proteção de endpoints · Titularidade dos registros
-
-### 🔒 Segurança de aplicações
-
-CORS · Validação de requisições  
-Integridade dos dados · Segurança das regras de negócio
-
-</div>
-
-```mermaid
-flowchart TD
-    A["Usuário"] --> B["Autenticação"]
-    B --> C{"Credenciais válidas?"}
-    C -->|Sim| D["Token JWT"]
-    C -->|Não| E["Acesso negado"]
-    D --> F["Autorização"]
-    F --> G["Recurso protegido"]
-
-    classDef blue fill:#10253D,stroke:#38BDF8,color:#FFFFFF
-    classDef green fill:#12372A,stroke:#4ADE80,color:#FFFFFF
-    classDef red fill:#391B25,stroke:#F87171,color:#FFFFFF
-
-    class A,B,C,F blue
-    class D,G green
-    class E red
-```
-
----
-
-<div align="center">
-
-## 04 — DATABASE & DATA ENGINEERING
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" width="36%" alt="Bancos de dados" />
-
-### Dados, persistência e modelagem
-
-**PostgreSQL · MySQL · MongoDB**
-
-<br/>
-
-<img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DATABASE_MODELING-0E7490?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DATA_ANALYSIS-172554?style=for-the-badge" />
-
-<br/><br/>
-
-Entidades · Atributos · Relacionamentos
-
-Chaves primárias · Chaves estrangeiras
-
-CRUD · Consultas SQL · Persistência
-
-JPA · Hibernate · Transações · Integridade
-
-**PostgreSQL como principal banco de dados de desenvolvimento.**
-
-</div>
-
----
-
-<div align="center">
-
-## 05 — SOFTWARE ARCHITECTURE
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=45&lines=Interface+%E2%86%92+API+%E2%86%92+Database;Software+Architecture;Business+Rules+%2B+Security" alt="Arquitetura de software" />
-
-</div>
-
-```mermaid
-flowchart TD
-
-    A["FRONTEND — React / Angular / Vue"]
-    B["COMMUNICATION — HTTP / REST / JSON"]
-    C["SECURITY — JWT / Spring Security"]
-    D["CONTROLLER — Requisições"]
-    E["SERVICE — Regras de negócio"]
-    F["REPOSITORY — Persistência"]
-    G["DATABASE — PostgreSQL"]
-
-    A <--> B
-    B <--> C
-    C <--> D
-    D <--> E
-    E <--> F
-    F <--> G
-
-    classDef frontend fill:#10253D,stroke:#38BDF8,color:#FFFFFF,stroke-width:2px
-    classDef security fill:#24204A,stroke:#A78BFA,color:#FFFFFF,stroke-width:2px
-    classDef backend fill:#12372A,stroke:#4ADE80,color:#FFFFFF,stroke-width:2px
-    classDef database fill:#10253D,stroke:#60A5FA,color:#FFFFFF,stroke-width:2px
-
-    class A,B frontend
-    class C security
-    class D,E,F backend
-    class G database
-```
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/SOLID-0284C7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CLEAN_CODE-0E7490?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LAYERED_ARCHITECTURE-172554?style=for-the-badge" />
-
-<br/>
-
-Separação de responsabilidades · Organização de código  
-Arquitetura em camadas · Manutenibilidade  
-Aplicação progressiva de boas práticas de engenharia
-
-</div>
-
----
-
-<div align="center">
-
-## 06 — DEVELOPMENT TOOLS
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,npm&theme=dark" width="65%" alt="Ferramentas de desenvolvimento" />
-
-<br/><br/>
-
-Git · GitHub · VS Code · IntelliJ · Postman · NPM
-
-<br/>
-
-<img src="https://img.shields.io/badge/VERSION_CONTROL-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/DEBUGGING-172554?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DOCUMENTATION-0284C7?style=for-the-badge&logo=markdown" />
-
-<br/><br/>
-
-Controle de versões · Commits · Branches  
-Build · Testes · Debugging · Documentação técnica
-
-</div>
-
----
-
-<div align="center">
-
-## 07 — LANGUAGES & AUTOMATION
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=py,c,cpp,cs,php&theme=dark" width="55%" alt="Linguagens complementares" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/MQL5-172554?style=for-the-badge" />
-
-### Conhecimentos complementares
-
-Python · C · C++ · C# · PHP · MQL5
-
-Lógica de programação · Algoritmos  
-Automação · Simulação · Desenvolvimento algorítmico  
-Regras operacionais · Análise de resultados
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=nodejs,dotnet&theme=dark" width="23%" alt="Ecossistemas complementares" />
-
-Node.js · .NET
-
-</div>
-
----
-
-<div align="center">
-
-## 08 — CLOUD, DEVOPS & INFRASTRUCTURE
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=docker,aws,azure,linux,githubactions&theme=dark" width="55%" alt="Cloud e infraestrutura" />
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=rabbitmq,redis&theme=dark" width="23%" alt="Mensageria e cache" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/CLOUD_COMPUTING-0284C7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/CI%2FCD-0E7490?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DEVOPS-172554?style=for-the-badge" />
-
-<br/><br/>
-
-Docker · Cloud Computing · Linux  
-GitHub Actions · CI/CD · Deploy  
-RabbitMQ · Redis · Mensageria · Cache  
-Observabilidade · Sistemas distribuídos
-
-**Áreas de estudo e aprofundamento profissional.**
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
 <a id="como-desenvolvo"></a>
 
-<div align="center">
+## `04` — Como desenvolvo
 
-# 🧠 DEVELOPMENT WORKFLOW
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2400&pause=1200&color=A78BFA&center=true&vCenter=true&width=800&height=55&lines=Entender+antes+de+implementar;Construir+com+responsabilidade;Testar%2C+revisar+e+evoluir" width="100%" alt="Entender, implementar, testar e evoluir" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=45&lines=Understand.+Plan.+Build.;Test.+Debug.+Validate.;Document.+Deploy.+Evolve." alt="Development Workflow" />
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-</div>
+<img src="https://img.shields.io/badge/01-ARQUITETURA-164E63?style=for-the-badge&labelColor=0D1117" alt="Arquitetura" />
 
-```mermaid
-flowchart TD
+<h3>🏗️ Organizar para evoluir</h3>
 
-    A["01 — ENTENDER"] --> B["02 — PLANEJAR"]
-    B --> C["03 — MODELAR"]
-    C --> D["04 — IMPLEMENTAR"]
-    D --> E["05 — TESTAR"]
-    E --> F["06 — DEPURAR"]
-    F --> G["07 — VALIDAR"]
-    G --> H["08 — PUBLICAR"]
-    H --> I["09 — EVOLUIR"]
+<p>Separar responsabilidades e estruturar a aplicação em camadas, com atenção à clareza e à manutenção.</p>
 
-    I -. Melhoria contínua .-> A
+<p><code>Camadas</code> <code>Responsabilidades</code> <code>SOLID em estudo</code></p>
 
-    classDef etapa fill:#10253D,stroke:#38BDF8,color:#FFFFFF,stroke-width:2px
+</td>
+<td width="50%" valign="top">
 
-    class A,B,C,D,E,F,G,H,I etapa
-```
+<img src="https://img.shields.io/badge/02-SEGURANÇA-312E81?style=for-the-badge&labelColor=0D1117" alt="Segurança" />
 
-<div align="center">
+<h3>🔐 Validar cada acesso</h3>
 
-### Engenharia, qualidade e organização
+<p>Verificar autenticação, permissões e titularidade dos registros conforme as regras da operação.</p>
 
-<img src="https://img.shields.io/badge/SCRUM-0284C7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/KANBAN-0E7490?style=for-the-badge" />
-<img src="https://img.shields.io/badge/SOFTWARE_QUALITY-172554?style=for-the-badge" />
+<p><code>Autenticação</code> <code>Autorização</code> <code>Titularidade</code></p>
 
-<br/><br/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Análise de requisitos · Planejamento · Modelagem  
-Implementação · Segurança · Testes  
-Documentação · Versionamento · Melhoria contínua
+<img src="https://img.shields.io/badge/03-CONSISTÊNCIA-155E75?style=for-the-badge&labelColor=0D1117" alt="Consistência" />
 
-</div>
+<h3>🗄️ Cuidar dos dados</h3>
 
----
+<p>Respeitar relacionamentos, tratar transações e considerar o que acontece quando uma operação se repete ou falha.</p>
 
-<div align="center">
+<p><code>Integridade</code> <code>Transações</code> <code>Validações</code></p>
 
-# 📊 BUSINESS & DATA INTELLIGENCE
+</td>
+<td width="50%" valign="top">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=45&lines=Technology+and+Business;Data+and+Decision+Making;Processes+and+Software" alt="Tecnologia e negócios" />
+<img src="https://img.shields.io/badge/04-QUALIDADE-3730A3?style=for-the-badge&labelColor=0D1117" alt="Qualidade" />
 
-### Administração & Gestão
+<h3>🧪 Verificar o comportamento</h3>
 
-Planejamento · Gestão de processos  
-Organização · Controles · Regras de negócio
+<p>Testar resultados, tratar erros e investigar causas para desenvolver soluções mais confiáveis.</p>
 
-### Finanças & Controladoria
+<p><code>Testes</code> <code>Debugging</code> <code>Tratamento de erros</code></p>
 
-Matemática financeira · Contabilidade  
-Auditoria · Finanças · Controladoria
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### Ciência de Dados
+<img src="https://img.shields.io/badge/05-RASTREABILIDADE-164E63?style=for-the-badge&labelColor=0D1117" alt="Rastreabilidade" />
 
-Análise de informações · Modelagem de dados  
-Pensamento analítico · Tomada de decisão
+<h3>🔎 Entender o que aconteceu</h3>
 
-<br/>
+<p>Valorizar registros de auditoria que permitam identificar ações, responsáveis e momentos relevantes do sistema.</p>
 
-<img src="https://img.shields.io/badge/TECHNOLOGY-0284C7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/BUSINESS-0E7490?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DATA-172554?style=for-the-badge" />
+<p><code>Auditoria</code> <code>Histórico</code> <code>Investigação</code></p>
 
-</div>
+</td>
+<td width="50%" valign="top">
 
----
+<img src="https://img.shields.io/badge/06-EVOLUÇÃO-312E81?style=for-the-badge&labelColor=0D1117" alt="Evolução" />
 
-<div align="center">
+<h3>🔄 Melhorar a cada ciclo</h3>
 
-# 📚 CONTINUOUS LEARNING
+<p>Revisar decisões, aprender com os resultados e aprimorar a implementação de forma progressiva.</p>
 
-**Áreas de desenvolvimento e evolução profissional**
+<p><code>Revisão</code> <code>Aprendizado</code> <code>Melhoria contínua</code></p>
 
-<br/>
+</td>
+</tr>
+</table>
 
-<img src="https://img.shields.io/badge/FRONTEND_DEVELOPMENT-0284C7?style=for-the-badge" />
+<br />
 
-<img src="https://img.shields.io/badge/BACKEND_DEVELOPMENT-0284C7?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/DATABASE_ENGINEERING-0284C7?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/SOFTWARE_SECURITY-0284C7?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/CLOUD_COMPUTING-0284C7?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/DEVOPS_%26_CI%2FCD-0284C7?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/MESSAGING_%26_CACHE-0284C7?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/SOFTWARE_ARCHITECTURE-0284C7?style=for-the-badge" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=5EEAD4&center=true&vCenter=true&width=750&height=45&lines=Continuous+Learning;Continuous+Improvement;Continuous+Evolution" alt="Aprendizado contínuo" />
-
-As tecnologias representam diferentes níveis de prática,
-conhecimento e aprofundamento.
-
-</div>
+<p align="center">
+  <code>ENTENDER</code>
+  &nbsp; / &nbsp;
+  <code>PLANEJAR</code>
+  &nbsp; / &nbsp;
+  <code>IMPLEMENTAR</code>
+  &nbsp; / &nbsp;
+  <code>TESTAR</code>
+  &nbsp; / &nbsp;
+  <code>EVOLUIR</code>
+</p>
 
 ---
 
-<div align="center">
+<a id="aprendizado"></a>
 
-# 📈 GITHUB ACTIVITY
+## `05` — Aprendizado contínuo
 
-<br/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2700&pause=1300&color=22D3EE&center=true&vCenter=true&width=800&height=55&lines=Aprender+faz+parte+da+constru%C3%A7%C3%A3o;Explorar%2C+praticar+e+aprofundar;Cada+projeto+abre+novas+possibilidades" width="100%" alt="Aprender, explorar, praticar e aprofundar" />
+</p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=leonardoguaracidasilvacruz15&bg_color=0D1117&color=38BDF8&line=38BDF8&point=5EEAD4&area=true&hide_border=true" width="100%" alt="Atividade no GitHub" />
+### 💻 Conhecimentos complementares
 
-</div>
+Contato por meio de estudos, projetos e experimentação. Os níveis de prática variam conforme a tecnologia.
+
+<table width="100%">
+<tr>
+<td>
+
+<h3>⌨️ Linguagens & automação</h3>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" height="38" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=c&theme=dark" height="38" alt="C" />
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="38" alt="C++" />
+  <img src="https://skillicons.dev/icons?i=cs&theme=dark" height="38" alt="C#" />
+  <img src="https://skillicons.dev/icons?i=php&theme=dark" height="38" alt="PHP" />
+</p>
+
+<p><strong>Python · C · C++ · C# · PHP · MQL5</strong></p>
+
+<p>Lógica algorítmica, automação e regras operacionais.</p>
+
+</td>
+</tr>
+<tr>
+<td>
+
+<h3>🌐 Web & dados</h3>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="38" alt="Node.js" />
+  <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" height="38" alt=".NET" />
+  <img src="https://skillicons.dev/icons?i=bootstrap&theme=dark" height="38" alt="Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="38" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="38" alt="MongoDB" />
+</p>
+
+<p><strong>Node.js · .NET · Bootstrap · MySQL · MongoDB</strong></p>
+
+<p>Estudos e experimentação com desenvolvimento web e diferentes bancos de dados.</p>
+
+</td>
+</tr>
+<tr>
+<td>
+
+<h3>☁️ Infraestrutura & organização</h3>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="38" alt="Docker" />
+</p>
+
+<p><strong>Fundamentos de Docker · Scrum · Kanban</strong></p>
+
+<p>Infraestrutura, organização das atividades e evolução incremental de funcionalidades.</p>
+
+</td>
+</tr>
+<tr>
+<td>
+
+<h3>📊 Gestão & análise</h3>
+
+<p>
+  <code>Finanças</code>
+  <code>Contabilidade</code>
+  <code>Auditoria</code>
+  <code>Controladoria</code>
+  <code>Ciência de Dados</code>
+</p>
+
+<p>Conhecimentos que complementam a análise de processos, controles e informações.</p>
+
+</td>
+</tr>
+</table>
+
+<br />
+
+### 🚀 Temas que quero aprofundar
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1200&color=A78BFA&center=true&vCenter=true&width=800&height=50&lines=Pr%C3%B3ximos+passos+do+aprendizado;Mais+pr%C3%A1tica%2C+profundidade+e+autonomia" width="100%" alt="Próximos passos do aprendizado" />
+</p>
+
+- **Engenharia:** testes, segurança, arquitetura e qualidade de software.
+- **Infraestrutura:** Docker, Cloud Computing, CI/CD e observabilidade.
+- **Sistemas:** cache, mensageria e arquiteturas distribuídas.
+- **Frontend:** evolução dos estudos e projetos com Angular e Vue.js.
+- **Mobile:** Flutter e React Native.
+- **Integrações:** GraphQL, SOAP e webhooks.
+- **Linguagens:** Go, Rust, Ruby e R.
+
+Esses temas representam meu direcionamento de estudo e evolução.
 
 ---
 
 <a id="objetivo"></a>
 
-<div align="center">
+## `06` — Objetivo profissional
 
-# 🎯 OBJETIVO PROFISSIONAL
+Busco uma oportunidade em **Desenvolvimento de Software / Engenharia de Software** para contribuir com aplicações reais, aplicar minha formação multidisciplinar e evoluir junto à equipe.
 
-<img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-0284C7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FULL_STACK_DEVELOPER-172554?style=for-the-badge" />
+Tenho interesse em construir soluções que conectem **código, processos e necessidades dos usuários**, com atenção às regras de negócio e à qualidade das entregas.
 
-<br/><br/>
-
-Busco oportunidades em Desenvolvimento de Software e
-Engenharia de Software, aplicando minha formação
-multidisciplinar na construção de soluções tecnológicas.
-
-Meu objetivo é contribuir com aplicações que conectem
-tecnologia, processos, dados e necessidades reais dos usuários.
-
-**Código organizado. Segurança. Qualidade. Visão de negócio.**
-
-</div>
-
----
+<br />
 
 <div align="center">
 
-# &lt;/&gt;
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1800&color=22D3EE&center=true&vCenter=true&width=800&height=65&lines=Construir.+Entender.+Testar.+Melhorar.+Repetir." width="100%" alt="Construir. Entender. Testar. Melhorar. Repetir." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=800&height=65&lines=Construir.+Entender.+Testar.;Melhorar.+Aprender.+Evoluir.;Code.+Business.+Technology." alt="Construir, entender, testar e evoluir" />
+<p>
+  <strong>Conhecimento técnico e visão de negócio em constante evolução.</strong>
+</p>
 
-**Transformando conhecimento técnico e visão de negócio em software.**
-
-<br/>
-
-<img src="https://img.shields.io/badge/ENGINEERING-0D2238?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DEVELOPMENT-0284C7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/INNOVATION-0E7490?style=for-the-badge" />
-
-<br/><br/>
-
-<a href="https://github.com/leonardoguaracidasilvacruz15">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-[↑ Voltar ao início](#sobre-mim)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:22D3EE&height=100&section=footer" alt="" />
 
 </div>
