@@ -1,8 +1,8 @@
-<div align="center">
+<div id="inicio" align="center">
 
 <img src="assets/leonardo-banner.gif" width="100%" alt="Leonardo Guaraci — Engenharia de Software e desenvolvimento Full Stack. Construir, entender, testar e evoluir." />
 
-### Olá! Sou o Leonardo👋
+### Olá! Sou o Leonardo 👋
 
 **Engenheiro de Software · Administrador de Empresas · Desenvolvedor Full Stack**
 
@@ -24,164 +24,694 @@ Unindo tecnologia, processos e dados para construir soluções de software.
 
 ## 👨‍💻 Sobre mim
 
-Sou **Engenheiro de Software e Administrador de Empresas**, com formação complementar em desenvolvimento, gestão, finanças e análise de dados.
+Sou **Engenheiro de Software e Administrador de Empresas**, com formação multidisciplinar em tecnologia, gestão, finanças e análise de dados.
 
-Meu foco é o desenvolvimento **Full Stack**, conectando interfaces, APIs e bancos de dados. Gosto de entender como uma funcionalidade percorre o sistema: o que o usuário precisa, quais regras devem ser respeitadas, como os dados são armazenados e como testar o resultado.
+Meu foco é o desenvolvimento **Full Stack**, conectando interfaces, APIs, regras de negócio, segurança e bancos de dados.
 
-Minha experiência de formação em Administração e Finanças contribui com uma visão de processos, planejamento e organização. Ao estudar e construir software, procuro relacionar as decisões técnicas às necessidades de quem vai usar o sistema.
+Busco compreender o ciclo completo de desenvolvimento de software, desde a identificação do problema até a implementação, testes, documentação, versionamento e publicação da aplicação.
 
-<a id="formacao"></a>
+Minha formação em Administração e Finanças contribui para uma visão que integra tecnologia, processos, planejamento e necessidades do negócio.
 
-## 🎓 Formação e visão de negócio
+<div align="center">
 
-- **Graduações:** Administração de Empresas e Engenharia de Software.
-- **Pós-graduações:** Desenvolvimento Full Stack, Cloud Computing e Ciência de Dados.
-- **MBAs:** formação com foco em Administração, Contabilidade, Finanças, Auditoria e Controladoria.
-- **Perfil:** pensamento analítico, planejamento e resolução estruturada de problemas.
+| 💻 Desenvolvimento | 🏗️ Engenharia | 📊 Visão de negócio |
+| :---: | :---: | :---: |
+| Aplicações Full Stack | Arquitetura de software | Gestão de processos |
+| Interfaces e APIs | Segurança e qualidade | Análise de dados |
+| Automação e integração | Modelagem de sistemas | Regras de negócio |
 
-Essa combinação me ajuda a analisar aplicações também pelo lado dos **processos, custos, controles, dados e regras de negócio**.
-
-<a id="tecnologias"></a>
-
-## 🛠️ Tecnologias que conectam as camadas
-
-Minha prática atual se concentra em conectar **interface, regras de negócio e persistência**.
-
-### Backend & segurança
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-334155?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-
-Java, Spring Data JPA/Hibernate, APIs REST, autenticação, autorização, BCrypt e validação de dados.
-
-### Frontend & experiência de uso
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-JavaScript, HTML, CSS, componentes, navegação e integração das interfaces com a API.
-
-### Dados & ferramentas
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-SQL, modelagem e relacionamentos entre entidades, JSON, versionamento, testes e debugging.
-
-| 🏗️ Organização | 🔐 Controle de acesso | 🗄️ Dados |
-| --- | --- | --- |
-| Arquitetura em camadas e separação de responsabilidades | Permissões por perfil e verificação da titularidade | Modelagem, persistência e transações |
-| Estudo e aplicação progressiva dos princípios SOLID | Autenticação e autorização com regras no backend | Consistência e prevenção de operações duplicadas |
-
-## 🔎 Meu olhar sobre o desenvolvimento
-
-- **O fluxo completo:** da ação na interface até a persistência no banco e a resposta da API.
-- **As regras de negócio:** estados, validações e condições necessárias para cada operação.
-- **A segurança:** diferença entre autenticação e autorização, titularidade dos registros e controle de acesso.
-- **A consistência dos dados:** relacionamentos, transações e prevenção de operações duplicadas.
-- **A qualidade:** tratamento de erros, testes, investigação de falhas e manutenção do código.
-- **A rastreabilidade:** registros de auditoria que ajudem a entender quem fez uma ação e quando ela aconteceu.
-
-<a id="como-desenvolvo"></a>
-
-## 🧠 Da ideia ao código
-
-```text
-  ENTENDER    →    PLANEJAR    →    MODELAR
-                                      ↓
-  EVOLUIR     ←    TESTAR      ←    IMPLEMENTAR
-                     ↓
-                  CORRIGIR
-```
-
-**Construção prática, revisão das decisões e melhoria contínua.**
-
-Antes de implementar, procuro responder:
-
-1. Qual problema precisa ser resolvido e para quem?
-2. Quais dados entram, quais regras se aplicam e o que deve retornar?
-3. Em qual camada essa responsabilidade deve ficar?
-4. Quem pode acessar ou alterar essas informações?
-5. O que acontece se a operação falhar ou for executada novamente?
-6. Como verificar se a solução funciona e pode ser mantida?
-
-Aprendo pela construção prática, pela leitura do código e pela revisão das decisões tomadas. Meu objetivo é desenvolver autonomia para explicar, implementar e evoluir cada parte do sistema.
+</div>
 
 ---
 
-## 🧩 Conhecimentos complementares
+<a id="formacao"></a>
 
-Além da stack principal, tive contato com estas áreas por meio de estudos, projetos e experimentação. Os níveis de prática variam conforme a tecnologia.
+## 🎓 Formação acadêmica
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>💻 Linguagens & automação</h3>
-<p><code>Python</code> <code>C</code> <code>C++</code> <code>C#</code> <code>PHP</code> <code>MQL5</code></p>
-<p>Lógica algorítmica, automação, regras operacionais e gerenciamento de risco.</p>
+
+### 🎓 Graduações
+
+- Engenharia de Software
+- Administração de Empresas
+
 </td>
 <td width="50%" valign="top">
-<h3>🌐 Web & dados</h3>
-<p><code>Node.js</code> <code>.NET</code> <code>Bootstrap</code></p>
-<p><code>MySQL</code> <code>MongoDB</code></p>
-<p>Estudos e experimentação com desenvolvimento web e diferentes bancos de dados.</p>
+
+### 💻 Pós-graduações
+
+- Desenvolvimento Full Stack
+- Cloud Computing
+- Ciência de Dados
+
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
-<h3>⚙️ Infraestrutura & organização</h3>
-<p><code>Docker</code> <code>Scrum</code> <code>Kanban</code></p>
-<p>Fundamentos de infraestrutura, organização de atividades e evolução incremental de funcionalidades.</p>
+
+### 📊 Gestão e finanças
+
+- Administração
+- Contabilidade
+- Finanças
+- Auditoria
+- Controladoria
+
 </td>
 <td width="50%" valign="top">
-<h3>📊 Gestão, finanças & análise</h3>
-<p>Administração e rotinas administrativas, matemática financeira, finanças, contabilidade, auditoria e controladoria.</p>
-<p>Modelagem de dados e Ciência de Dados.</p>
+
+### 🧠 Competências
+
+- Pensamento analítico
+- Planejamento
+- Modelagem de processos
+- Resolução de problemas
+- Análise de dados
+
+</td>
+</tr>
+</table>
+
+> Tecnologia e visão de negócio trabalhando juntas para construir soluções de software.
+
+---
+
+<a id="tecnologias"></a>
+
+<div align="center">
+
+# ⚡ TECH STACK
+
+**Tecnologias, ferramentas e conhecimentos aplicados ao desenvolvimento de software.**
+
+</div>
+
+## 🎨 Frontend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,vue&theme=dark&perline=8" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=tailwind,bootstrap,sass,vite&theme=dark" />
+
+</div>
+
+| Tecnologia | Aplicação |
+| :--- | :--- |
+| React | Interfaces e componentização |
+| Next.js | Desenvolvimento de aplicações web |
+| Angular | Interfaces estruturadas e Angular CLI |
+| Vue.js | Componentes e reatividade |
+| TypeScript | Tipagem, lógica e organização |
+| JavaScript | Interatividade e comportamento |
+| HTML5 e CSS3 | Estrutura e estilização |
+| Tailwind, Bootstrap e SCSS | Estilização e responsividade |
+
+---
+
+## ⚙️ Backend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/REST_API-0D2238?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+<img src="https://img.shields.io/badge/JSON-172554?style=for-the-badge&logo=json&logoColor=white" />
+
+</div>
+
+- Desenvolvimento de APIs REST.
+- Arquitetura em camadas.
+- Controllers, Services e Repositories.
+- Entidades e DTOs.
+- Injeção de dependências.
+- Validação de dados.
+- Regras de negócio.
+- Persistência e transações.
+- Tratamento de erros.
+
+---
+
+## 🔐 Security & Authentication
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
+<img src="https://img.shields.io/badge/JWT-20232A?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+<img src="https://img.shields.io/badge/BCrypt-0D2238?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RBAC-172554?style=for-the-badge" />
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔑 Autenticação
+
+- Login de usuários
+- Validação de credenciais
+- Tokens JWT
+- Hash de senhas
+- Verificação por código
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Autorização
+
+- Controle de acesso
+- Permissões por perfil
+- Proteção de endpoints
+- Validação de requisições
+- Segurança das regras de negócio
+
 </td>
 </tr>
 </table>
 
 ---
 
-## 🌱 Em constante evolução
+## 🗄️ Database & Data Engineering
 
-Quero aprofundar minha base em **testes, segurança, arquitetura de software, infraestrutura e qualidade**, com prática progressiva em Docker, CI/CD, observabilidade, cache, mensageria e sistemas distribuídos.
+<div align="center">
 
-### Outras tecnologias que quero explorar
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" />
 
-| Frente | Interesses de estudo |
-| --- | --- |
-| Linguagens | Go, Rust, Ruby e R |
-| Frontend | Angular e Vue.js |
-| Mobile | Flutter e React Native |
-| Integrações | GraphQL, SOAP e webhooks |
-| Engenharia e infraestrutura | Cloud Computing, CI/CD, arquiteturas distribuídas, mensageria, cache e observabilidade |
+<br/><br/>
 
-Esses são interesses de evolução, apresentados separadamente das tecnologias que utilizo com maior foco atualmente.
+<img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Database_Modeling-0D2238?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data_Analysis-172554?style=for-the-badge" />
 
+</div>
 
+| Área | Conhecimentos |
+| :--- | :--- |
+| Modelagem | Entidades, atributos e relacionamentos |
+| SQL | Consultas, inserções e atualizações |
+| Persistência | JPA, Hibernate e Repository |
+| Integridade | Chaves primárias e estrangeiras |
+| Transações | Consistência das operações |
+| Dados | Organização e análise de informações |
 
-<a id="objetivo"></a>
+PostgreSQL é o banco de dados utilizado como foco principal nos meus projetos Full Stack.
 
-## 🎯 Objetivo profissional
+---
 
-Busco uma oportunidade em **Desenvolvimento de Software / Engenharia de Software**, onde possa aplicar minha formação multidisciplinar, contribuir com a equipe e continuar aprendendo com problemas reais.
+## 🧰 Development Tools
 
-Tenho interesse em construir e evoluir aplicações que conectem **código, processos e necessidades dos usuários**, com atenção às regras de negócio, à clareza da implementação e à qualidade das entregas.
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,npm&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Version_Control-0D2238?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/Debugging-172554?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Documentation-0E7490?style=for-the-badge&logo=markdown&logoColor=white" />
+
+</div>
+
+Versionamento, commits, documentação técnica, testes de integração, investigação de erros e organização de projetos.
 
 ---
 
 <div align="center">
 
-### Construir. Entender. Testar. Melhorar. Repetir. 🚀
+# 🏗️ SOFTWARE ARCHITECTURE
 
-Transformando conhecimento técnico e visão de negócio em software.
+**Minha visão sobre a integração das camadas de uma aplicação.**
 
-[Voltar ao início](#sobre-mim)
+</div>
+
+```mermaid
+flowchart TD
+
+    A["🖥️ FRONTEND<br/>React · Next.js · Angular · Vue"]
+    B["🌐 COMUNICAÇÃO<br/>HTTP · REST API · JSON"]
+    C["🔐 SEGURANÇA<br/>JWT · Autenticação · Autorização"]
+    D["⚙️ CONTROLLER<br/>Recebimento de requisições"]
+    E["🧠 SERVICE<br/>Regras de negócio"]
+    F["📦 REPOSITORY<br/>Persistência de dados"]
+    G["🗄️ DATABASE<br/>PostgreSQL"]
+
+    A <--> B
+    B <--> C
+    C <--> D
+    D <--> E
+    E <--> F
+    F <--> G
+
+    classDef front fill:#0C2540,stroke:#38BDF8,color:#FFFFFF
+    classDef security fill:#172554,stroke:#818CF8,color:#FFFFFF
+    classDef backend fill:#12372A,stroke:#4ADE80,color:#FFFFFF
+    classDef database fill:#0C2540,stroke:#60A5FA,color:#FFFFFF
+
+    class A,B front
+    class C security
+    class D,E,F backend
+    class G database
+```
+
+<div align="center">
+
+| Interface | Regras de negócio | Persistência |
+| :---: | :---: | :---: |
+| Experiência do usuário | Validação e processamento | Integridade dos dados |
+| Componentização | Separação de responsabilidades | Relacionamentos |
+| Requisições HTTP | Segurança e controle | Transações |
+
+</div>
+
+---
+
+<div align="center">
+
+# 🚀 FEATURED PROJECTS
+
+**Projetos desenvolvidos para aplicar conhecimentos técnicos e evoluir profissionalmente.**
+
+</div>
+
+<table>
+<tr>
+<td colspan="2" align="center">
+
+<h2>🚛 NEXORA Logistics</h2>
+
+<img src="https://img.shields.io/badge/ERP-LOGISTICS-0284C7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Arquitetura-Full_Stack-0D2238?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Status-Em_finalização-F59E0B?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,java,spring,postgres&theme=dark" />
+
+<p>
+Plataforma empresarial de logística B2B, desenvolvida com arquitetura em camadas, integração entre frontend e backend, banco de dados relacional e controle de acesso.
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🏢 Perfis e funcionalidades
+
+- Cliente
+- Motorista
+- Financeiro
+- Central de atendimento
+- Operacional
+- Administrador
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Engenharia aplicada
+
+- APIs REST
+- Autenticação JWT
+- Regras de negócio
+- Rastreamento logístico
+- Fluxos financeiros
+- Persistência de dados
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<h2>⚖️ Áureum Advocacia</h2>
+
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+<img src="https://img.shields.io/badge/Publicado-238636?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=angular,ts,sass,html,css&theme=dark" />
+
+<p>Landing page institucional para um escritório de advocacia fictício.</p>
+
+<p>Componentização, navegação, identidade visual e design responsivo.</p>
+
+<a href="https://github.com/leonardoguaracidasilvacruz15/aureum-advocacia-angular">
+<img src="https://img.shields.io/badge/VER_PROJETO-0D2238?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<h2>🍰 Dolce Amore</h2>
+
+<img src="https://img.shields.io/badge/Vue.js-42B883?style=for-the-badge&logo=vuedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Publicado-238636?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=vue,ts,vite,html,css&theme=dark" />
+
+<p>Landing page para uma confeitaria artesanal fictícia.</p>
+
+<p>Carrossel automático, mural assimétrico, reatividade e identidade visual personalizada.</p>
+
+<a href="https://github.com/leonardoguaracidasilvacruz15/dolce-amore-vue">
+<img src="https://img.shields.io/badge/VER_PROJETO-0D2238?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
+
+### 📷 Dolce Amore — Prévia do projeto
+
+<a href="https://github.com/leonardoguaracidasilvacruz15/dolce-amore-vue">
+<img src="https://raw.githubusercontent.com/leonardoguaracidasilvacruz15/dolce-amore-vue/main/docs/images/inicio.webp" width="90%" alt="Landing page Dolce Amore" />
+</a>
+
+</div>
+
+<br/>
+
+<table>
+<tr>
+<td width="100%" align="center">
+
+<h2>📈 Desenvolvimento Algorítmico — MQL5</h2>
+
+<img src="https://img.shields.io/badge/MQL5-0D2238?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Algorithmic_Development-0284C7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Automation-172554?style=for-the-badge" />
+
+<p>
+Desenvolvimento de algoritmos, Expert Advisors, simuladores, filtros operacionais, gerenciamento de risco e análise de resultados.
+</p>
+
+</td>
+</tr>
+</table>
+
+---
+
+<a id="como-desenvolvo"></a>
+
+<div align="center">
+
+# 🧠 DEVELOPMENT WORKFLOW
+
+**Da identificação do problema à evolução contínua do software.**
+
+</div>
+
+```mermaid
+flowchart TD
+
+    A["01 · ENTENDER"] --> B["02 · PLANEJAR"]
+    B --> C["03 · MODELAR"]
+    C --> D["04 · IMPLEMENTAR"]
+    D --> E["05 · TESTAR"]
+    E --> F["06 · DEPURAR"]
+    F --> G["07 · VALIDAR"]
+    G --> H["08 · PUBLICAR"]
+    H --> I["09 · EVOLUIR"]
+    I -. Melhoria contínua .-> A
+
+    classDef etapa fill:#0C2540,stroke:#38BDF8,color:#FFFFFF,stroke-width:2px
+
+    class A,B,C,D,E,F,G,H,I etapa
+```
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🔎 Planejamento
+
+Entender o problema, identificar requisitos e estruturar a solução.
+
+</td>
+<td width="33%" valign="top">
+
+### 💻 Implementação
+
+Organizar responsabilidades e desenvolver funcionalidades.
+
+</td>
+<td width="33%" valign="top">
+
+### 🧪 Qualidade
+
+Testar, investigar erros, validar e melhorar o código.
+
+</td>
+</tr>
+
+<tr>
+<td width="33%" valign="top">
+
+### 🔐 Segurança
+
+Proteger informações, operações e permissões.
+
+</td>
+<td width="33%" valign="top">
+
+### 📚 Documentação
+
+Registrar decisões, funcionalidades e instruções.
+
+</td>
+<td width="33%" valign="top">
+
+### 🚀 Entrega
+
+Versionar, publicar e evoluir a aplicação.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# 🧩 COMPLEMENTARY KNOWLEDGE
+
+**Conhecimentos multidisciplinares, estudos e experimentação tecnológica.**
+
+</div>
+
+## 💻 Linguagens e automação
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,cs&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/MQL5-0D2238?style=for-the-badge" />
+
+</div>
+
+Lógica de programação, algoritmos, automação e resolução estruturada de problemas.
+
+## 🌐 Ecossistemas de desenvolvimento
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,dotnet,bootstrap&theme=dark" />
+
+</div>
+
+Estudos e experimentação com diferentes ecossistemas de desenvolvimento de software.
+
+## ☁️ Cloud, infraestrutura e mensageria
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=docker,aws,azure,linux,rabbitmq,redis&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CI%2FCD-0284C7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DevOps-172554?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Cloud_Computing-0E7490?style=for-the-badge" />
+
+</div>
+
+Áreas de estudo e aprofundamento relacionadas à infraestrutura, publicação, automação, cache e comunicação entre sistemas.
+
+## 📊 Administração, finanças e dados
+
+<div align="center">
+
+| Administração | Finanças | Ciência de Dados |
+| :---: | :---: | :---: |
+| Gestão de processos | Matemática financeira | Análise de informações |
+| Planejamento | Contabilidade | Modelagem de dados |
+| Organização | Auditoria | Pensamento analítico |
+| Regras de negócio | Controladoria | Tomada de decisão |
+
+</div>
+
+---
+
+<div align="center">
+
+# 📚 CONTINUOUS LEARNING
+
+**Desenvolvimento profissional e evolução tecnológica contínua.**
+
+</div>
+
+<table>
+<tr>
+<td width="10%" align="center">🔷</td>
+<td><b>Frontend Development</b></td>
+<td>React, Next.js, Angular e Vue.js</td>
+</tr>
+<tr>
+<td align="center">🔷</td>
+<td><b>Backend Development</b></td>
+<td>Java, Spring Boot e APIs REST</td>
+</tr>
+<tr>
+<td align="center">🔷</td>
+<td><b>Database Engineering</b></td>
+<td>PostgreSQL, SQL e modelagem</td>
+</tr>
+<tr>
+<td align="center">🔷</td>
+<td><b>Software Security</b></td>
+<td>JWT, autenticação e autorização</td>
+</tr>
+<tr>
+<td align="center">🔷</td>
+<td><b>Version Control</b></td>
+<td>Git, GitHub e documentação</td>
+</tr>
+<tr>
+<td align="center">🔷</td>
+<td><b>Cloud & Deploy</b></td>
+<td>Infraestrutura e publicação</td>
+</tr>
+<tr>
+<td align="center">🔷</td>
+<td><b>DevOps & Automation</b></td>
+<td>Docker e CI/CD</td>
+</tr>
+<tr>
+<td align="center">🔷</td>
+<td><b>Messaging & Cache</b></td>
+<td>RabbitMQ e Redis</td>
+</tr>
+<tr>
+<td align="center">🔷</td>
+<td><b>Software Architecture</b></td>
+<td>SOLID e arquitetura distribuída</td>
+</tr>
+<tr>
+<td align="center">🔷</td>
+<td><b>Software Quality</b></td>
+<td>Testes, manutenção e observabilidade</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/BUILD-0284C7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LEARN-0E7490?style=for-the-badge" />
+<img src="https://img.shields.io/badge/TEST-172554?style=for-the-badge" />
+<img src="https://img.shields.io/badge/EVOLVE-2563EB?style=for-the-badge" />
+
+</div>
+
+As tecnologias apresentadas representam diferentes níveis de experiência, prática e aprofundamento contínuo.
+
+---
+
+<div align="center">
+
+# 📊 GITHUB ACTIVITY
+
+<img src="https://github-readme-stats.vercel.app/api?username=leonardoguaracidasilvacruz15&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=38BDF8" width="49%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=leonardoguaracidasilvacruz15&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8" width="40%" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=leonardoguaracidasilvacruz15&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+<a id="objetivo"></a>
+
+<div align="center">
+
+# 🎯 OBJETIVO PROFISSIONAL
+
+<img src="https://img.shields.io/badge/SOFTWARE_ENGINEERING-0284C7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FULL_STACK_DEVELOPMENT-172554?style=for-the-badge" />
+
+</div>
+
+Busco uma oportunidade em **Desenvolvimento de Software e Engenharia de Software**, onde possa aplicar minha formação multidisciplinar, contribuir com a equipe e evoluir através de desafios reais.
+
+Meu objetivo é construir soluções que conectem tecnologia, processos, dados e necessidades dos usuários, com atenção à segurança, clareza da implementação, organização e qualidade das entregas.
+
+Tenho interesse especial em desenvolvimento Full Stack, arquitetura de software, integração de sistemas e automação de processos.
+
+---
+
+<div align="center">
+
+# 💻
+
+## Construir. Entender. Testar. Evoluir.
+
+**Transformando conhecimento técnico e visão de negócio em software.**
+
+<br/>
+
+<img src="https://img.shields.io/badge/Engenharia_de_Software-0D2238?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Full_Stack-0284C7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Tecnologia_e_Gestão-172554?style=for-the-badge" />
+
+<br/><br/>
+
+<a href="https://github.com/leonardoguaracidasilvacruz15">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<a href="#inicio">
+<img src="https://img.shields.io/badge/↑_VOLTAR_AO_TOPO-0284C7?style=for-the-badge" />
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:172554,100:0284C7&height=130&section=footer" width="100%" />
 
 </div>
